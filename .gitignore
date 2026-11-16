@@ -15,3 +15,6 @@ package-lock.json
 # Ignore the vendor file and bundle for alternative installation
 vendor/
 .bundle/
+
+# Local copy of the quantum-sde-viz page, used only by the local preview (the live site loads it from GitHub Pages)
+viz-preview/
